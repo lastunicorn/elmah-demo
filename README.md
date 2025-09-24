@@ -1,6 +1,9 @@
-# Elmah Demo
+# Elmah Demo (with XML Files)
 
 `Elmah` is a framework for logging errors in a ASP.NET application.
+
+- https://elmah.github.io/
+- https://github.com/elmah/Elmah
 
 ## How To Use
 
