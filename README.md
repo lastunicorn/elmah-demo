@@ -8,6 +8,10 @@ The current branch, `master`, contains a dummy ASP.NET Web API application.
 
 Switch to another branch to see how `Elmah` is installed and used.
 
+## References
+
+- https://learn.microsoft.com/en-us/aspnet/web-forms/overview/older-versions-getting-started/deploying-web-site-projects/logging-error-details-with-elmah-cs
+
 ---
 
 # Donations

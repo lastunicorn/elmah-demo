@@ -1,4 +1,5 @@
 ﻿using System.Web.Http;
+using Elmah.Contrib.WebApi;
 
 namespace DustInTheWind.ElmahDemo
 {
@@ -16,6 +17,8 @@ namespace DustInTheWind.ElmahDemo
                 routeTemplate: "api/{controller}/{id}",
                 defaults: new { id = RouteParameter.Optional }
             );
+
+            config.Filters.Add(new ElmahHandleErrorApiAttribute());
         }
     }
 }

@@ -8,6 +8,7 @@ namespace DustInTheWind.ElmahDemo.Controllers
         // GET api/values
         public IEnumerable<string> Get()
         {
+            throw new System.Exception("Test exception from ValuesController.Get");
             return new string[] { "value1", "value2" };
         }
 
